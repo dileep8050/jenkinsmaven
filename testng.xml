@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+<!--    <groups>-->
+<!--        <run>-->
+<!--            <include name="abc"/>-->
+<!--        </run>-->
+<!--    </groups>-->
+    <test verbose="2" preserve-order="true" name="Login Testcases" enabled="true">
+        <classes>
+            <class name="com.dileep.tests.Day1"/>
+            <class name="com.dileep.tests.Day2"/>
+        </classes>
+    </test>
+    <test verbose="2" preserve-order="true" name="Search Testcases">
+        <parameter name="username" value="root"/>
+        <parameter name="password" value="admin"/>
+        <classes>
+            <class name="com.dileep.tests.Day3">
+                <methods>
+                    <include name="loan.*"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test verbose="2" preserve-order="true" name="Loan Testcases">
+        <classes>
+            <class name="com.dileep.tests.Day4"/>
+            <class name="com.dileep.tests.Day6"/>
+        </classes>
+    </test>
+</suite>
